@@ -16,4 +16,5 @@
 # Principles and creative work
 
 - [Digital sovereignty](digital-sovereignty.md)
+- [KDE and Qt ecosystem resources](KDE-QT-ECOSYSTEM-RESOURCES.md)
 - [Mirrorchain creative system](creative-system.md)
