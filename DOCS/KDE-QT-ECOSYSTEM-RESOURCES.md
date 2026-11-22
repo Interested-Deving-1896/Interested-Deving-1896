@@ -38,7 +38,6 @@ formal affiliation with Interested-Deving-1896 or the OpenOS Project.
 | [KDE UserBase](https://userbase.kde.org/) | End-user documentation, guides, and help |
 | [KDE TechBase](https://techbase.kde.org/) | Technical and contributor-oriented documentation |
 | [KDE.org](https://kde.org/) | Main KDE project website and entry point |
-| [KDE Support](https://kde.org/support/) | User help and support pathways |
 
 ## News, announcements, and community publications
 
