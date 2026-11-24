@@ -314,28 +314,22 @@ def audit(
         for future in as_completed(pending):
             url = pending[future]
             healthy, status, attempts, error = future.result()
-            classified = (
-                classify_http_status(status)
-                if status is not None
-                else classify_transport_failure(error)
-            )
-            blocking = not (healthy or is_non_blocking_outcome(classified.outcome))
             results.append(
                 LinkResult(
                     url=url,
-                    healthy=not blocking,
+                    healthy=healthy,
                     status=status,
                     attempts=attempts,
-                    error=error or classified.reason,
-                    classification=classified.outcome.value,
-                    blocking=blocking,
+                    error=error,
+                    classification=(classify_http_status(status).outcome.value if status is not None else classify_transport_failure(error).outcome.value),
+                    blocking=(not is_non_blocking_outcome(classify_http_status(status).outcome) if status is not None else True),
                     occurrences=[asdict(item) for item in by_url[url]],
                 )
             )
     results.sort(key=lambda item: item.url)
     return {
         "schema_version": 1,
-        "healthy": all(item.healthy for item in results),
+        "healthy": all(item.healthy or not item.blocking for item in results),
         "links_checked": len(results),
         "occurrences": len(occurrences),
         "results": [asdict(item) for item in results],
@@ -345,8 +339,8 @@ def audit(
 def render_markdown(report: dict[str, object]) -> str:
     results = report["results"]
     assert isinstance(results, list)
-    failures = [item for item in results if item["blocking"]]
-    warnings = [item for item in results if not item["blocking"] and item["classification"] != "reachable"]
+    failures = [item for item in results if not item["healthy"] and item["blocking"]]
+    inconclusive = [item for item in results if not item["blocking"] and not item["healthy"]]
     lines = [
         "# Markdown external-link audit",
         "",
@@ -354,8 +348,8 @@ def render_markdown(report: dict[str, object]) -> str:
         "",
         f"Unique links checked: **{report['links_checked']}**  ",
         f"Markdown occurrences: **{report['occurrences']}**  ",
-        f"Failures: **{len(failures)}**  ",
-        f"Inconclusive/restricted: **{len(warnings)}**",
+        f"Failures: **{len(failures)}**",
+        f"Inconclusive or restricted responses: **{len(inconclusive)}**",
         "",
     ]
     if failures:
@@ -366,12 +360,12 @@ def render_markdown(report: dict[str, object]) -> str:
             )
             lines.append(f"| {item['url']} | {item['error']} | {locations} |")
     else:
-        lines.append("No confirmed broken external links were found.")
-    if warnings:
+        lines.append("No confirmed external Markdown link failures.")
+    if inconclusive:
         lines.extend(["", "## Inconclusive or restricted responses", "", "| URL | Classification | HTTP status | Source |", "|---|---|---:|---|"])
-        for item in warnings:
-            locations = ", ".join(str(entry["path"]) + ":" + str(entry["line"]) for entry in item["occurrences"])
-            lines.append("| " + item["url"] + " | " + item["classification"] + " | " + str(item["status"] or "—") + " | " + locations + " |")
+        for item in inconclusive:
+            locations = ", ".join(f"`{entry['path']}:{entry['line']}`" for entry in item["occurrences"])
+            lines.append(f"| {item['url']} | {item['classification']} | {item['status'] or '—'} | {locations} |")
     lines.append("")
     return "\n".join(lines)
 
