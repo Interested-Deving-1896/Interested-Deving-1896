@@ -14,6 +14,7 @@ versioned with the automation source.
 | [Profile-system architecture](architecture.md) | Personal and organization identity boundaries, publication targets, and documentation flow |
 | [Organization README publication](profiles.md) | Template validation, allowlisted destinations, credentials, and local commands |
 | [Digital sovereignty](digital-sovereignty.md) | Practical open-source principles informed by KDE's public guidance |
+| [KDE and Qt ecosystem resources](KDE-QT-ECOSYSTEM-RESOURCES.md) | Curated upstream governance, principles, privacy, community, news, support, and developer references |
 | [Automation documentation](https://interested-deving-1896.github.io/fork-sync-all/) | Published reference for the mirror and maintenance control plane |
 | [Locally consumed Fork-Sync-All documentation](fork-sync-all.md) | Index to the imported DOCS/ and docs/ trees, retained under DOCS/upstream/fork-sync-all/ |
 | [Architecture](https://interested-deving-1896.github.io/fork-sync-all/architecture.html) | Three-organization chain, GitLab leg, and data flow |
