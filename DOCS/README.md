@@ -11,6 +11,7 @@ versioned with the automation source.
 | Resource | Purpose |
 |---|---|
 | [Profile README](https://github.com/Interested-Deving-1896/Interested-Deving-1896/blob/main/README.md) | Workspace overview, current focus, principles, and entry points |
+| [Get involved](get-involved.md) | Contributor pathways, project discovery, first-contribution guidance, and community boundaries |
 | [Profile-system architecture](architecture.md) | Personal and organization identity boundaries, publication targets, and documentation flow |
 | [Organization README publication](profiles.md) | Template validation, allowlisted destinations, credentials, and local commands |
 | [Digital sovereignty](digital-sovereignty.md) | Practical open-source principles informed by KDE's public guidance |
