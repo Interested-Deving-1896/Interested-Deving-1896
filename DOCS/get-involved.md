@@ -34,7 +34,7 @@ and choose the repository closest to the work you want to do.
 - The [Fork-Sync-All control plane](https://github.com/Interested-Deving-1896/fork-sync-all)
   owns cross-repository automation, synchronization, and its canonical
   operational documentation.
-- The [workspace profile README](../README.md) summarizes the ecosystem and
+- The [workspace profile README](https://github.com/Interested-Deving-1896/Interested-Deving-1896/blob/main/README.md) summarizes the ecosystem and
   links to the principal projects.
 - Each project's own README, CONTRIBUTING guide, issue tracker, license, and
   Code of Conduct are authoritative for that project.
@@ -82,8 +82,8 @@ or communication channels apply to this workspace.
 ## Community and support
 
 Use the contact routes and support instructions published by the specific
-project. The workspace's [SUPPORT guide](../SUPPORT.md) and
-[CONTRIBUTING guide](../CONTRIBUTING.md) explain where to direct general
+project. The workspace's [SUPPORT guide](https://github.com/Interested-Deving-1896/Interested-Deving-1896/blob/main/SUPPORT.md) and
+[CONTRIBUTING guide](https://github.com/Interested-Deving-1896/Interested-Deving-1896/blob/main/CONTRIBUTING.md) explain where to direct general
 questions and changes to this profile repository.
 
 ## How this relates to Fork-Sync-All
