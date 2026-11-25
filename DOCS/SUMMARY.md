@@ -7,6 +7,7 @@
 # Profile system
 
 - [Architecture](architecture.md)
+- [Get involved](get-involved.md)
 - [Organization README publication](profiles.md)
 - [Publication targets](generated/profile-targets.md)
 - [Publication authentication and settings](publication-authentication.md)
