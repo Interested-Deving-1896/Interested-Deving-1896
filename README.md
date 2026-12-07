@@ -240,6 +240,7 @@ The Mirrorchain has two fictional creative representatives:
 ## Connect
 
 - GitHub: [@Interested-Deving-1896](https://github.com/Interested-Deving-1896)
+- GitHub user API: [REST API profile](https://api.github.com/users/Interested-Deving-1896)
 - OpenOS Project links: [linktr.ee/OpenOS_Project](https://linktr.ee/OpenOS_Project)
 - Contributions: use the issue tracker or pull requests in the relevant source repository
 - Repository guidance: [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Accessibility](ACCESSIBILITY.md)
