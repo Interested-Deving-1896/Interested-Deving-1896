@@ -91,6 +91,39 @@ into a second, quickly stale operational manual.
 | [Accessibility system](https://github.com/Interested-Deving-1896/fork-sync-all/blob/main/DOCS/accessibility.md) | README checks, WCAG auditing, audio, and Braille artifacts |
 | [Operational runbooks](https://github.com/Interested-Deving-1896/fork-sync-all/blob/main/DOCS/runbooks.md) | Mirror recovery, validation, and incident response |
 
+## Inclusive education resource discovery
+
+The proposed **Agnostic Sogi123 Engine** is an independent, provider-neutral
+resource-discovery capability within the Accessibility workstream. It is
+intended to help people find and review public educational resources about
+sexual orientation and gender identity (SOGI), with British Columbia as an
+initial regional profile.
+
+Initial public references:
+
+- [SOGI 123](https://www.sogieducation.org/) — educational resources and program
+  background.
+- [SOGI 123 resources for British Columbia](https://www.sogieducation.org/our-work/where-we-support/british-columbia/)
+  — regional educator-network information and featured resources.
+- [Robert Quartermain Centre for SOGI-Inclusive Excellence in Education at UBC](https://sogi.educ.ubc.ca/)
+  — independent university research, practice, policy and educator resources.
+
+**Source-status note:** SOGI 123's website reports that ARC Foundation is
+winding down and that a possible transition of SOGI 123 is being explored; its
+published update does not announce a successor agreement. Separately, the
+Government of British Columbia announced on November 25, 2026 that it was
+removing SOGI 123 materials from provincial government websites and resources.
+These are distinct source statements and should not be conflated.
+
+This project is independent. It is not affiliated with, endorsed by, or
+speaking for SOGI 123, ARC Foundation, UBC, any school district, or any
+government. Resources are linked and attributed; third-party content is not
+republished unless its license and permissions are verified. The engine does
+not collect or infer anyone's identity, process student records, or provide
+legal, clinical, counseling, safeguarding, or curriculum advice.
+
+Implementation tracking: [Agnostic Sogi123 Engine across FSA, UAAPI and BDFS](https://github.com/Interested-Deving-1896/fork-sync-all/issues/1535).
+
 ## Fork-Sync-All mirror chain 🪞
 
 [`fork-sync-all`](https://github.com/Interested-Deving-1896/fork-sync-all)

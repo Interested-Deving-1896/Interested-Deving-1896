@@ -23,6 +23,10 @@ versioned with the automation source.
 | [Accessibility reference](https://github.com/Interested-Deving-1896/fork-sync-all/blob/main/DOCS/accessibility.md) | Accessible README checks, WCAG auditing, audio, and Braille output |
 | [Operational runbooks](https://github.com/Interested-Deving-1896/fork-sync-all/blob/main/DOCS/runbooks.md) | Recovery and incident-response procedures |
 
+## Inclusive education resource discovery
+
+| [Agnostic Sogi123 Engine](https://github.com/Interested-Deving-1896/fork-sync-all/issues/1535) | Proposed read-only, attributed discovery of public inclusive-education resources; see source-status and privacy boundaries in the profile README. |
+
 ## Complete automation reference
 
 The canonical documentation index remains
