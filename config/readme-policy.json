@@ -27,6 +27,7 @@
     "OpenCollective-support%20tiers",
     "kde.org/for/digital-sovereignty/",
     "AI_agent-ready-2ea44f",
+    "AI_models-Cohere",
     "Open_in-Codex",
     "Open_in-Claude_Code",
     "Open_in-GitHub_Copilot",
@@ -36,6 +37,7 @@
   "managed_blocks": {
     "badges": [
       "[![AI agent ready](https://img.shields.io/badge/AI_agent-ready-2ea44f?style=flat-square)](https://github.com/Interested-Deving-1896/fork-sync-all/blob/main/DOCS/ai-agent-badges.md)",
+      "[![Cohere models](https://img.shields.io/badge/AI_models-Cohere-39594D?style=flat-square)](https://docs.cohere.com/docs/models)",
       "[![Open in Codex](https://img.shields.io/badge/Open_in-Codex-000000?style=flat-square&logo=openai&logoColor=white)](https://openai.com/codex/)",
       "[![Open in Claude Code](https://img.shields.io/badge/Open_in-Claude_Code-d97757?style=flat-square&logo=anthropic&logoColor=white)](https://claude.ai/code)",
       "[![Open in GitHub Copilot](https://img.shields.io/badge/Open_in-GitHub_Copilot-181717?style=flat-square&logo=githubcopilot&logoColor=white)](https://github.com/copilot)",
@@ -54,7 +56,12 @@
   },
   "stale_after_days": 180,
   "strict_warnings": false,
-  "translation_languages": ["de", "es", "fr", "it"],
+  "translation_languages": [
+    "de",
+    "es",
+    "fr",
+    "it"
+  ],
   "ai": {
     "provider": "openai-compatible",
     "model": "gpt-4o-mini"
