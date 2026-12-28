@@ -1,0 +1,5 @@
+repository=Interested-Deving-1896/fork-sync-all
+branch=main
+commit=35baef04a5b1a95e35f8124e55cd614d9e08c1d1
+DOCS=DOCS/upstream/fork-sync-all/DOCS
+docs=DOCS/upstream/fork-sync-all/docs
